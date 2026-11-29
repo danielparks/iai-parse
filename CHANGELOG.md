@@ -2,7 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
-## Release 0.1.7 (2026-11-28)
+## main branch
+
+The release process failed to create artifacts for 0.1.7, so we moved straight to 0.1.8.
 
 ### Security fixes
 
