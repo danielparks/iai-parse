@@ -8,12 +8,15 @@ All notable changes to this project will be documented in this file.
 
 * Update [git2] to avoid undefined behavior ([RUSTSEC-2026-0183], [RUSTSEC-2026-0184]). This does not appear to affect iai-parse.
 * Update [anyhow] to avoid unsoundness ([RUSTSEC-2026-0190]). This does not appear to affect iai-parse.
+* Update [libz-sys] to avoid heap buffer overflow ([RUSTSEC-2026-0544]). I’m unsure if this affects iai-parse.
 
 [git2]: https://github.com/rust-lang/git2-rs
 [RUSTSEC-2026-0183]: https://rustsec.org/advisories/RUSTSEC-2026-0183
 [RUSTSEC-2026-0184]: https://rustsec.org/advisories/RUSTSEC-2026-0184
 [anyhow]: https://github.com/dtolnay/anyhow
 [RUSTSEC-2026-0190]: https://rustsec.org/advisories/RUSTSEC-2026-0190
+[libz-sys]: https://github.com/rust-lang/libz-sys
+[RUSTSEC-2026-0544]: https://rustsec.org/advisories/RUSTSEC-2026-0544
 
 ## Release 0.1.6 (2025-10-21)
 
