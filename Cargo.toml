@@ -15,7 +15,7 @@ rust-version = "1.87"
 anyhow = "1.0.103"
 clap = { version = "4.5.23", features = ["derive"] }
 csv = "1.1.6"
-git2 = { version = "0.21.0", default-features = false }
+git2 = { version = "0.22.0", default-features = false }
 indexmap = "2.14.0"
 
 [dev-dependencies]

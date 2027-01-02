@@ -8,7 +8,7 @@ The release process failed to create artifacts for 0.1.7, so we moved straight t
 
 ### Security fixes
 
-* Update [git2] to avoid undefined behavior ([RUSTSEC-2026-0183], [RUSTSEC-2026-0184]). This does not appear to affect iai-parse.
+* Update [git2] to avoid undefined behavior ([RUSTSEC-2026-0183], [RUSTSEC-2026-0184], [RUSTSEC-2026-0706]). These do not appear to affect iai-parse.
 * Update [anyhow] to avoid unsoundness ([RUSTSEC-2026-0190]). This does not appear to affect iai-parse.
 * Update [libz-sys] to avoid heap buffer overflow ([RUSTSEC-2026-0544]). I’m unsure if this affects iai-parse.
 
@@ -19,6 +19,7 @@ The release process failed to create artifacts for 0.1.7, so we moved straight t
 [RUSTSEC-2026-0190]: https://rustsec.org/advisories/RUSTSEC-2026-0190
 [libz-sys]: https://github.com/rust-lang/libz-sys
 [RUSTSEC-2026-0544]: https://rustsec.org/advisories/RUSTSEC-2026-0544
+[RUSTSEC-2026-0706]: https://rustsec.org/advisories/RUSTSEC-2026-0706
 
 ## Release 0.1.6 (2025-10-21)
 
